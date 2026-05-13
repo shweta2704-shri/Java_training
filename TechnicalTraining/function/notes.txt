@@ -1,0 +1,12 @@
+Difference betweeen method and function
+method:It is declared inside the class
+function: It is declared outside the class
+
+Modern java refers to the latest enhancement and features intoduce in java for java 8 onwards
+
+Functional Programming /Declarative Programming:
+It is where we say what we want without having to say how to do it.
+Ex:class
+
+Lambda expression Syntax
+()parameter                 ->(Lambda Expresiion)               {}(lambda body)
